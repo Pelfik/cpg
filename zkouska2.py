@@ -71,7 +71,7 @@ def zpracuj_uzivatele(id_uzivatele):
 
 
 def uloz_do_souboru(data, nazev_souboru):
-    # ZDE DOPLŇTE VÁŠ KÓD
+
     with open(nazev_souboru, "w") as file:
         json.dump(data, file)
 
