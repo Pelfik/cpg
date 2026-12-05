@@ -20,8 +20,6 @@
 def prevod_na_znamky(body):
     znamky = []
 
-    # ZDE DOPLŇTE VÁŠ KÓD
-
     for value in body:
         if value < 0 or value > 100:
             znamky.append("neplatne")
